@@ -1,0 +1,575 @@
+file,actual,predicted
+data\Tomato___healthy\0de569a8-21c5-4d22-b9c9-ba0ef0f2b614___RS_HL 0314.JPG,healthy,healthy
+data\Tomato___healthy\1b6ac535-3a40-40c7-a626-d11181dfb5a4___GH_HL Leaf 304.JPG,healthy,healthy
+data\Tomato___healthy\d75f7a19-059a-4b25-a265-5c3f74e279a3___RS_HL 0030.JPG,healthy,healthy
+data\Tomato___healthy\10126910-47a0-4b22-b3ee-ce9eb4d5d7b5___GH_HL Leaf 350.JPG,healthy,healthy
+data\Tomato___healthy\fccb58ad-1644-403e-851b-dd3a27c893ef___GH_HL Leaf 387.1.JPG,healthy,healthy
+data\Tomato___healthy\59cc3bec-c66b-43f7-a445-42af2d7be410___GH_HL Leaf 476.JPG,healthy,healthy
+data\Tomato___healthy\7a73a7f9-27e3-4898-be48-97ddcaa094a4___GH_HL Leaf 381.JPG,healthy,healthy
+data\Tomato___healthy\c1aad9bf-ed08-4cb9-9ef0-8c0d4a3de010___GH_HL Leaf 319.JPG,healthy,healthy
+data\Tomato___healthy\5104e988-bef6-45fe-9677-095a045239ad___GH_HL Leaf 449.JPG,healthy,healthy
+data\Tomato___healthy\29289230-4809-46cd-ba98-77af06af3f32___RS_HL 9651.JPG,healthy,healthy
+data\Tomato___healthy\f2758dd2-5274-45df-8f00-639731ec3120___RS_HL 9750.JPG,healthy,healthy
+data\Tomato___healthy\8328f7fb-5929-4920-921a-ae9a24db66c2___RS_HL 0597.JPG,healthy,healthy
+data\Tomato___healthy\3c8fb1de-5acf-4194-8a8c-5349067cbaf8___RS_HL 0351.JPG,healthy,healthy
+data\Tomato___healthy\b5631e3d-6e99-41f0-a36f-fe45e352278b___RS_HL 9835.JPG,healthy,healthy
+data\Tomato___healthy\8d4a3b2d-bcef-4861-a0a0-c3cb0a1990ce___GH_HL Leaf 204.JPG,healthy,healthy
+data\Tomato___healthy\82b63dfc-d0b6-4bb3-afc4-db8d61476b10___GH_HL Leaf 415.JPG,healthy,healthy
+data\Tomato___healthy\691682b4-7c83-4cb9-a0d6-e1fbdcc4fea3___RS_HL 0232.JPG,healthy,healthy
+data\Tomato___healthy\ae3582b0-2528-4534-954b-1f9b1372c10f___RS_HL 9861.JPG,healthy,healthy
+data\Tomato___healthy\98e0a217-023f-45ad-a1b7-3719a5fdea49___GH_HL Leaf 283.JPG,healthy,healthy
+data\Tomato___healthy\bad3b814-de59-4c37-8f47-00ed153f7e4f___RS_HL 0214.JPG,healthy,healthy
+data\Tomato___healthy\223cb57a-b9b7-4c9a-b03e-701a8548ff4d___GH_HL Leaf 248.JPG,healthy,healthy
+data\Tomato___healthy\27bda660-1691-4763-a125-824f521587d9___RS_HL 0305.JPG,healthy,healthy
+data\Tomato___healthy\db03386a-1a65-4e4f-b9b7-d80ad6cabefd___RS_HL 0632.JPG,healthy,healthy
+data\Tomato___healthy\a154b0c0-ad46-47ec-b9f4-50a4ee625849___RS_HL 9827.JPG,healthy,healthy
+data\Tomato___healthy\bcf2a4c7-5e73-4443-b39c-74fd6895afb5___GH_HL Leaf 248.1.JPG,healthy,healthy
+data\Tomato___healthy\e969c25d-8cc4-4730-a65b-330cd4d38c9a___GH_HL Leaf 427.JPG,healthy,healthy
+data\Tomato___healthy\3b247bc2-44d4-4fea-ae3e-aef886d27e45___RS_HL 0584.JPG,healthy,healthy
+data\Tomato___healthy\f96987aa-d19d-415b-a68c-73a07a47d521___RS_HL 9736.JPG,healthy,healthy
+data\Tomato___healthy\7ce1f8c1-1542-4d7b-be27-11e29d572283___GH_HL Leaf 508.2.JPG,healthy,healthy
+data\Tomato___healthy\1f763a4e-3f17-44c1-be1b-a8752d2b93a1___RS_HL 9830.JPG,healthy,healthy
+data\Tomato___healthy\3a211a87-cac9-4393-84ca-51e240e1b043___RS_HL 0210.JPG,healthy,healthy
+data\Tomato___healthy\b92d2f0f-ba99-44bd-be14-a5ad7763543f___RS_HL 9953.JPG,healthy,healthy
+data\Tomato___healthy\70097a25-88b2-4c9a-800b-5a978cdf4c7c___GH_HL Leaf 384.1.JPG,healthy,healthy
+data\Tomato___healthy\50e94883-d7f1-4165-8c48-2f999ed1eef6___GH_HL Leaf 478.1.JPG,healthy,healthy
+data\Tomato___healthy\5b28f6a8-cf40-4f35-82ad-16470dd69bd5___RS_HL 9658.JPG,healthy,healthy
+data\Tomato___healthy\a8036d3b-eda1-4309-b2ac-5a409963f4d7___RS_HL 9840.JPG,healthy,healthy
+data\Tomato___healthy\59f54d36-b98b-4271-88ed-7a9672907bee___RS_HL 0519.JPG,healthy,healthy
+data\Tomato___healthy\2e96661f-a313-4deb-bf32-1eacbc10c48d___GH_HL Leaf 424.JPG,healthy,healthy
+data\Tomato___healthy\af78f888-bd62-44bb-8223-6be0cf0950fc___GH_HL Leaf 491.JPG,healthy,healthy
+data\Tomato___healthy\dd311971-e56c-4305-805e-a011ecebd38b___GH_HL Leaf 432.JPG,healthy,healthy
+data\Tomato___healthy\ce56d8ec-bfd5-4755-8010-c42658f8d597___RS_HL 0090.JPG,healthy,healthy
+data\Tomato___healthy\c6acee22-6c56-41a8-ae90-26c6064e0261___GH_HL Leaf 468.JPG,healthy,healthy
+data\Tomato___healthy\1531dc0c-64d5-49f2-a78a-c7b39882a47a___RS_HL 9727.JPG,healthy,healthy
+data\Tomato___healthy\791d2730-66b2-418b-abe0-548208783e44___RS_HL 0589.JPG,healthy,healthy
+data\Tomato___healthy\cf4431f9-8b69-46dd-80fb-732f1a652027___RS_HL 0510.JPG,healthy,healthy
+data\Tomato___healthy\2e0a7517-332f-4799-a083-5d393172909a___RS_HL 0612.JPG,healthy,healthy
+data\Tomato___healthy\0bfe260c-a71e-474e-bfb1-78f1e5ca5698___RS_HL 0497.JPG,healthy,healthy
+data\Tomato___healthy\583238e5-392b-40ef-9bbe-be54bda61477___RS_HL 9869.JPG,healthy,healthy
+data\Tomato___healthy\9a3e2912-5d94-4eb0-9bb2-4035eaf4c884___RS_HL 0102.JPG,healthy,healthy
+data\Tomato___healthy\eb2c25bd-b896-45f1-b3a2-7ca6b78c219d___GH_HL Leaf 351.JPG,healthy,healthy
+data\Tomato___healthy\806a1f93-1b9f-4860-91e1-9aff2d68c494___RS_HL 0468.JPG,healthy,healthy
+data\Tomato___healthy\9aeac2ec-83f4-4348-bc26-8f55b8eb6c52___RS_HL 9817.JPG,healthy,healthy
+data\Tomato___healthy\5dd2a498-7eff-4da7-9c0f-8c394103e52c___RS_HL 0611.JPG,healthy,healthy
+data\Tomato___healthy\502bbd0a-8c84-4723-8e16-446655d5563d___RS_HL 0423.JPG,healthy,healthy
+data\Tomato___healthy\ec57d9f8-7dcc-49e6-9ce7-af7d01eda4d1___RS_HL 9718.JPG,healthy,healthy
+data\Tomato___healthy\3f5047d4-f421-4313-9281-f333f60caadd___RS_HL 9659.JPG,healthy,healthy
+data\Tomato___healthy\1d1221b5-1a59-43bb-a616-8f7a404785b6___RS_HL 0451.JPG,healthy,healthy
+data\Tomato___healthy\b7e3a280-a031-475d-95b2-a1d2f0f49e02___GH_HL Leaf 279.JPG,healthy,healthy
+data\Tomato___healthy\ec1137c0-ec94-4d00-aabd-97bb603f94c4___GH_HL Leaf 407.JPG,healthy,healthy
+data\Tomato___healthy\b6256250-7248-410b-b369-08cb07166099___GH_HL Leaf 452.JPG,healthy,healthy
+data\Tomato___healthy\a882bb71-3c0f-4778-94db-9a228cfe619a___RS_HL 0095.JPG,healthy,healthy
+data\Tomato___healthy\ceb2bf82-b22d-43bb-9a32-cac11e19febd___RS_HL 0406.JPG,healthy,healthy
+data\Tomato___healthy\b48b9ce8-56ae-4ada-b90d-148b253d8a74___GH_HL Leaf 184.JPG,healthy,healthy
+data\Tomato___healthy\f48aed97-8db4-40a5-aa39-e2c3c70fe8be___GH_HL Leaf 524.1.JPG,healthy,healthy
+data\Tomato___healthy\7f80c0af-c88f-40ec-be87-14d7595248d8___RS_HL 9721.JPG,healthy,healthy
+data\Tomato___healthy\c5708e70-747e-44d9-ab7f-356157bfe0ec___RS_HL 9813.JPG,healthy,healthy
+data\Tomato___healthy\de40125f-3f01-4c7e-9406-529d033fdb52___RS_HL 0498.JPG,healthy,healthy
+data\Tomato___healthy\6c93e40c-bd94-4583-8651-2b9d7215a392___RS_HL 0054.JPG,healthy,healthy
+data\Tomato___healthy\b912741f-b778-4e29-98d0-eb33de28c180___RS_HL 9656.JPG,healthy,healthy
+data\Tomato___healthy\06d90ad5-eb13-49aa-ae04-3a4a5454963d___RS_HL 0620.JPG,healthy,healthy
+data\Tomato___healthy\b632d565-2883-4d01-a994-2068433bac08___RS_HL 9843.JPG,healthy,healthy
+data\Tomato___healthy\939be2cc-6c00-4205-85cd-5276c12969e0___RS_HL 9883.JPG,healthy,healthy
+data\Tomato___healthy\083426c2-0042-4788-91ea-b7d93395c24a___RS_HL 9929.JPG,healthy,healthy
+data\Tomato___healthy\93228670-1f62-4e23-8993-a488ff7068c0___GH_HL Leaf 257.1.JPG,healthy,healthy
+data\Tomato___healthy\82a343d3-1a57-4190-b0d7-8e8c88e832a7___GH_HL Leaf 306.JPG,healthy,healthy
+data\Tomato___healthy\e1517f9b-6bab-415b-b8f5-1f52dd544b2d___RS_HL 0203.JPG,healthy,healthy
+data\Tomato___healthy\3f1ce663-3715-4220-bbce-93bcc9f0c478___GH_HL Leaf 311.JPG,healthy,healthy
+data\Tomato___healthy\b1e628a8-b250-4ee7-9d3f-60f93a6a556b___RS_HL 0148.JPG,healthy,healthy
+data\Tomato___healthy\bc5416cb-a48f-4ed0-ab8e-0ffd7ef25f12___RS_HL 9992.JPG,healthy,healthy
+data\Tomato___healthy\b5ff3a01-04bd-47d0-99c5-cb90ec1f9916___RS_HL 9804.JPG,healthy,healthy
+data\Tomato___healthy\8940094d-3432-4690-b2b7-9a5996a82f86___RS_HL 0426.JPG,healthy,healthy
+data\Tomato___healthy\397c68cc-c2f8-4a52-8468-557c8181bc9e___GH_HL Leaf 247.JPG,healthy,healthy
+data\Tomato___healthy\5d1894ec-b384-4a2a-951c-0ef866776500___GH_HL Leaf 523.4.JPG,healthy,healthy
+data\Tomato___healthy\13053341-b112-411c-bc76-8cadbcb4eded___GH_HL Leaf 223.JPG,healthy,healthy
+data\Tomato___healthy\1a02fa87-a194-482e-b4ac-8dec2064d793___RS_HL 0022.JPG,healthy,healthy
+data\Tomato___healthy\56821d0b-8d8c-47ed-9754-3c16c9c97cb8___GH_HL Leaf 286.JPG,healthy,healthy
+data\Tomato___healthy\7620a603-c3cd-4893-9481-901c9950bb00___GH_HL Leaf 263.1.JPG,healthy,healthy
+data\Tomato___healthy\4ce6844e-2a92-47aa-9115-0eb1a9a0611c___GH_HL Leaf 464.1.JPG,healthy,healthy
+data\Tomato___healthy\3ea001ac-b49b-4382-a95d-a602fba00a5a___GH_HL Leaf 445.JPG,healthy,healthy
+data\Tomato___healthy\8a5ed87d-5122-4aaf-8e39-9a3433c5f76c___RS_HL 0524.JPG,healthy,healthy
+data\Tomato___healthy\95706580-86d7-49c2-be2e-66f19331c731___GH_HL Leaf 335.JPG,healthy,healthy
+data\Tomato___healthy\8ad09f74-a565-413a-bcf5-21cf58a4db3a___RS_HL 0173.JPG,healthy,healthy
+data\Tomato___healthy\0864ab65-d40d-4902-8213-09df86cf049e___GH_HL Leaf 400.JPG,healthy,healthy
+data\Tomato___healthy\ab1658d8-ef48-4068-b2b5-ce49fb3d06c0___GH_HL Leaf 397.1.JPG,healthy,healthy
+data\Tomato___healthy\da3e3bf7-80da-479b-99f1-f86f18d8a264___GH_HL Leaf 511.1.JPG,healthy,healthy
+data\Tomato___healthy\83a8e340-30f9-4e2f-b825-a1078d5c63cf___RS_HL 0033.JPG,healthy,healthy
+data\Tomato___healthy\cf6c530d-522f-4990-9d02-3445623266d7___RS_HL 0364.JPG,healthy,healthy
+data\Tomato___healthy\bb7e22d2-f187-4358-a78a-0ea71ecfadcb___RS_HL 9818.JPG,healthy,healthy
+data\Tomato___healthy\ad270b53-60f2-4d27-8d7a-54d8f60f268b___RS_HL 0253.JPG,healthy,healthy
+data\Tomato___healthy\ef55e589-0ad8-4602-be35-e0ee6aa33b8a___GH_HL Leaf 300.JPG,healthy,healthy
+data\Tomato___healthy\676eaef6-b16c-4f13-a39d-86c22f64da83___GH_HL Leaf 356.JPG,healthy,healthy
+data\Tomato___healthy\9b0e031b-27c2-4c62-8923-ccc3ce5a4048___GH_HL Leaf 401.1.JPG,healthy,healthy
+data\Tomato___healthy\9bda0790-8cb2-4dce-8b8a-debdbd08a67d___GH_HL Leaf 388.JPG,healthy,healthy
+data\Tomato___healthy\d88b90c0-2850-425d-af82-7bfb0f6a9dd4___GH_HL Leaf 361.JPG,healthy,healthy
+data\Tomato___healthy\ab203172-45d2-492f-94e0-6d15a1d34209___RS_HL 9831.JPG,healthy,healthy
+data\Tomato___healthy\961e5369-8899-4d35-a83c-82eb55c2a848___GH_HL Leaf 188.2.JPG,healthy,healthy
+data\Tomato___healthy\09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.JPG,healthy,healthy
+data\Tomato___healthy\9fb8872e-e963-4d2c-9b16-62757705ca3f___RS_HL 0130.JPG,healthy,healthy
+data\Tomato___healthy\bb8861fc-350e-49da-86aa-1b475a2d5442___GH_HL Leaf 325.JPG,healthy,healthy
+data\Tomato___healthy\f4d64977-50b0-4967-87cf-95f282f287d4___RS_HL 0554.JPG,healthy,healthy
+data\Tomato___healthy\c4a30e2a-f520-4cdc-a58d-7ea1eb7c22e6___GH_HL Leaf 454.JPG,healthy,healthy
+data\Tomato___healthy\0fee8af3-ca03-418c-a71c-c4fb0a80dc7b___RS_HL 0199.JPG,healthy,healthy
+data\Tomato___healthy\5d5b9f07-dd6a-4927-9ca0-92945e9ad8df___GH_HL Leaf 209.1.JPG,healthy,healthy
+data\Tomato___healthy\5df79085-2c00-41d6-ac0f-33a831a16d89___RS_HL 9634.JPG,healthy,healthy
+data\Tomato___healthy\a2118ec3-8434-4e93-8a4a-aa93262dfa76___RS_HL 0551.JPG,healthy,healthy
+data\Tomato___healthy\83eb200d-ef9d-4b98-b4c1-58b7f0b169e4___RS_HL 0421.JPG,healthy,healthy
+data\Tomato___healthy\6d4e6329-bb8c-417c-8d28-6241a22c0a86___GH_HL Leaf 411.JPG,healthy,healthy
+data\Tomato___healthy\20d3ba25-f161-4ede-a42a-7a3020ebda3d___RS_HL 0124.JPG,healthy,healthy
+data\Tomato___healthy\c56b4a9c-dd6f-48ac-ac94-c4fbf6194031___GH_HL Leaf 364.1.JPG,healthy,healthy
+data\Tomato___healthy\59b3cd39-7a2f-4dc0-a08b-4c88f893f338___RS_HL 9792.JPG,healthy,healthy
+data\Tomato___healthy\3d0c2ad7-4fc4-48df-9ee0-11932921ddd0___RS_HL 0633.JPG,healthy,healthy
+data\Tomato___healthy\776714ac-7a89-4449-bde9-9b9911f1a371___RS_HL 9886.JPG,healthy,healthy
+data\Tomato___healthy\6e970455-6b05-4c23-82e0-ce913197ff8e___RS_HL 9684.JPG,healthy,healthy
+data\Tomato___healthy\1d024f2a-0ceb-4560-81fc-1114e6341f02___RS_HL 0431.JPG,healthy,healthy
+data\Tomato___healthy\6193b998-c9ab-46fc-9ca9-249efceb9220___RS_HL 0642.JPG,healthy,healthy
+data\Tomato___healthy\abaaf21a-3c59-4a00-825e-2f05f045bbf9___RS_HL 0066.JPG,healthy,healthy
+data\Tomato___healthy\203dd699-5df7-4f6d-ad63-d1557033f04a___RS_HL 9788.JPG,healthy,healthy
+data\Tomato___healthy\6456344c-0dca-4ea8-8ad9-7f2809182e73___RS_HL 9832.JPG,healthy,healthy
+data\Tomato___healthy\918886d9-62bf-46a4-97f9-0afe76641b25___GH_HL Leaf 365.1.JPG,healthy,healthy
+data\Tomato___healthy\633b3f16-21a5-4e44-b9fe-8ba149264915___RS_HL 0482.JPG,healthy,healthy
+data\Tomato___healthy\89ecd925-23ef-4bfe-8c55-cad05161aca2___GH_HL Leaf 236.1.JPG,healthy,healthy
+data\Tomato___healthy\d06e33fb-58bf-440f-9dbc-a1ceec9abaea___GH_HL Leaf 383.JPG,healthy,healthy
+data\Tomato___healthy\3be7ae8c-bacb-4877-b6b5-c2251d22b431___GH_HL Leaf 497.1.JPG,healthy,healthy
+data\Tomato___healthy\3005a6ed-8ede-4bc5-ab3c-a54f87c45716___GH_HL Leaf 353.1.JPG,healthy,healthy
+data\Tomato___healthy\522cba8a-8cf7-4d39-a73e-0602ab6fc71f___RS_HL 0288.JPG,healthy,healthy
+data\Tomato___healthy\fcfb486e-63dc-405c-8a17-0551e5f76959___RS_HL 9663.JPG,healthy,healthy
+data\Tomato___healthy\668e811e-7b65-404e-9bc5-6519efb1c708___RS_HL 0160.JPG,healthy,healthy
+data\Tomato___healthy\3eaf72d6-be20-4929-b6dc-58f6c9edf2bd___RS_HL 0031.JPG,healthy,healthy
+data\Tomato___healthy\12c28bfa-a576-4787-8d4e-a500ac446766___RS_HL 0526.JPG,healthy,healthy
+data\Tomato___healthy\5733d6bf-494a-4da8-a15f-5903f4f05807___RS_HL 0259.JPG,healthy,healthy
+data\Tomato___healthy\48e28bd8-2395-4541-a64c-fd6fab030f06___GH_HL Leaf 352.1.JPG,healthy,healthy
+data\Tomato___healthy\f54a5053-dca2-4460-bd8d-27be3eb1e9b4___GH_HL Leaf 495.1.JPG,healthy,healthy
+data\Tomato___healthy\9582a64b-e8a3-476f-9127-af5b45b0d833___RS_HL 0121.JPG,healthy,healthy
+data\Tomato___healthy\31e077d4-97f5-4e4c-8b76-e2ccbf52ed2d___RS_HL 0460.JPG,healthy,healthy
+data\Tomato___healthy\96d85e53-b980-42f7-8e3d-cd6f7ec9c287___GH_HL Leaf 520.5.JPG,healthy,healthy
+data\Tomato___healthy\15ba0299-5f38-47ed-ab19-fe6a72737705___RS_HL 9732.JPG,healthy,healthy
+data\Tomato___healthy\3b0d89df-61d0-407f-9a26-661c8bb730cf___GH_HL Leaf 242.JPG,healthy,healthy
+data\Tomato___healthy\b5142952-d782-4b4a-bf1b-db96da849191___RS_HL 0081.JPG,healthy,healthy
+data\Tomato___healthy\e2991a66-412d-4841-8dc0-524e38338a82___GH_HL Leaf 517.1.JPG,healthy,healthy
+data\Tomato___healthy\ab8170dd-6785-4298-a0a3-d2d40e9e6558___RS_HL 0192.JPG,healthy,healthy
+data\Tomato___healthy\8edbb3bf-ae44-4870-9c39-cd33fd088a55___RS_HL 0429.JPG,healthy,healthy
+data\Tomato___healthy\e53267d6-9a69-4e42-9ddc-8481a337b3e0___RS_HL 0073.JPG,healthy,healthy
+data\Tomato___healthy\d1750517-689b-4372-a717-6b81c0dd64b0___GH_HL Leaf 262.JPG,healthy,healthy
+data\Tomato___healthy\225003c5-d8a1-48ce-b315-42df4b99c51a___RS_HL 0464.JPG,healthy,healthy
+data\Tomato___healthy\eb2c5c0c-2422-4c38-af0a-624e97f9f981___RS_HL 0603.JPG,healthy,healthy
+data\Tomato___healthy\edfbcb80-5821-4c6e-a464-79f119de35ae___RS_HL 9903.JPG,healthy,healthy
+data\Tomato___healthy\c1dfd66e-7c0c-40a7-8280-0aa1aaf5436b___GH_HL Leaf 431.JPG,healthy,healthy
+data\Tomato___healthy\d84eb3b6-3321-4034-9bcc-d2cddb8a3467___RS_HL 0053.JPG,healthy,healthy
+data\Tomato___healthy\6dca3464-9e71-4edf-9ca5-746b5eebe418___GH_HL Leaf 352.JPG,healthy,healthy
+data\Tomato___healthy\48ffe8ac-3cd7-4d15-a928-6775f657ddae___GH_HL Leaf 264.1.JPG,healthy,healthy
+data\Tomato___healthy\73815ecf-ee85-4bba-864f-f47d01a96615___RS_HL 0348.JPG,healthy,healthy
+data\Tomato___healthy\fad6841f-6194-4cf4-8101-b42206bd476c___RS_HL 0411.JPG,healthy,healthy
+data\Tomato___healthy\ce9cef60-51af-4e89-bbe7-bf463d767e99___RS_HL 0614.JPG,healthy,healthy
+data\Tomato___healthy\de914baa-f72d-4cbf-a9fd-a60baf466e06___GH_HL Leaf 450.1.JPG,healthy,healthy
+data\Tomato___healthy\32622151-b281-4603-9d7f-cf5df8201e4c___GH_HL Leaf 171.JPG,healthy,healthy
+data\Tomato___healthy\5c4d21aa-76f8-4ab7-8440-65fd3cac640b___GH_HL Leaf 263.JPG,healthy,healthy
+data\Tomato___healthy\717efedc-6fcb-4509-895f-369d82161acf___RS_HL 0184.JPG,healthy,healthy
+data\Tomato___healthy\f2acd891-c219-4c76-b2e7-a55c7c92e018___RS_HL 9898.JPG,healthy,healthy
+data\Tomato___healthy\8a4dc6f9-2f54-4bdd-957f-d9fb709e1b26___GH_HL Leaf 302.1.JPG,healthy,healthy
+data\Tomato___healthy\b2652ef9-f0d2-4039-b40a-520073551b16___RS_HL 0009.JPG,healthy,healthy
+data\Tomato___healthy\bae543d4-d61d-45e6-aa0c-eaf45af53456___GH_HL Leaf 349.JPG,healthy,healthy
+data\Tomato___healthy\e2085395-2d3c-4698-ad7f-da9fdc73c4d1___GH_HL Leaf 254.JPG,healthy,healthy
+data\Tomato___healthy\d382d5de-6608-4492-a1eb-e4c525f8b3e4___GH_HL Leaf 461.JPG,healthy,healthy
+data\Tomato___healthy\c52610f1-e253-49ac-bb6f-af3dc1d9c396___GH_HL Leaf 363.1.JPG,healthy,healthy
+data\Tomato___healthy\07cb5416-a029-467f-a306-252c2a64d2e6___RS_HL 0543.JPG,healthy,healthy
+data\Tomato___healthy\f7d044c0-6900-4624-9c20-fa27aa0911ff___GH_HL Leaf 275.JPG,healthy,healthy
+data\Tomato___healthy\8ee7fa28-296c-4cf0-970b-d2015b1b75e8___GH_HL Leaf 327.JPG,healthy,healthy
+data\Tomato___healthy\e28f30cb-755a-459b-b653-96d44b3b01b5___RS_HL 9926.JPG,healthy,healthy
+data\Tomato___healthy\1d1017be-8cd6-4967-894b-1b9fb89d7d6e___RS_HL 0270.JPG,healthy,healthy
+data\Tomato___healthy\f021c403-3d7b-4369-a928-531ca45c3b08___RS_HL 9682.JPG,healthy,healthy
+data\Tomato___healthy\adc79be8-ca9e-4cf7-b62c-453e0e5fbdec___GH_HL Leaf 307.1.JPG,healthy,healthy
+data\Tomato___healthy\9dfa9d89-0a19-4e22-81c1-07c54a21f982___RS_HL 9768.JPG,healthy,healthy
+data\Tomato___healthy\5576cac9-71e4-4ec3-96bd-9b5cfa94fef4___GH_HL Leaf 267.JPG,healthy,healthy
+data\Tomato___healthy\2d9352d7-2509-40a1-be35-01404448266c___RS_HL 9805.JPG,healthy,healthy
+data\Tomato___healthy\2db5d3de-824c-4e62-9db1-e271d13ea27e___GH_HL Leaf 273.1.JPG,healthy,healthy
+data\Tomato___healthy\9a5d3900-8707-4088-8ec0-1fad45d8bd11___GH_HL Leaf 339.JPG,healthy,healthy
+data\Tomato___healthy\6c4da977-110b-4191-abfa-faa22ccc7dc7___RS_HL 9848.JPG,healthy,healthy
+data\Tomato___healthy\8ab801ee-afee-4025-b5e8-5927465bd455___RS_HL 0212.JPG,healthy,healthy
+data\Tomato___healthy\4e67dd9d-8a92-4b30-bb08-2e30d34acde7___RS_HL 0245.JPG,healthy,healthy
+data\Tomato___healthy\eb0b95d9-4012-494c-85b6-48f7e250c958___GH_HL Leaf 404.JPG,healthy,healthy
+data\Tomato___healthy\e7a9a772-95f5-4bd4-ad34-831c3c47c024___RS_HL 9909.JPG,healthy,healthy
+data\Tomato___healthy\a0285527-98c1-40b7-992b-404644387ad8___GH_HL Leaf 509.4.JPG,healthy,healthy
+data\Tomato___healthy\c866865c-d239-48ff-9134-92df32fe972a___RS_HL 9791.JPG,healthy,healthy
+data\Tomato___healthy\0a334ae6-bea3-4453-b200-85e082794d56___GH_HL Leaf 310.1.JPG,healthy,healthy
+data\Tomato___healthy\3e2fa71c-73a6-48f5-9175-4d43a078115a___RS_HL 0159.JPG,healthy,healthy
+data\Tomato___healthy\2a7e1698-9747-40e6-994e-5d4dc1d2b239___RS_HL 0279.JPG,healthy,healthy
+data\Tomato___healthy\014b5e19-7917-4d76-b632-b5dd31d999ec___RS_HL 9640.JPG,healthy,healthy
+data\Tomato___healthy\9d447b38-bd33-46f0-880b-324481fbae19___RS_HL 0366.JPG,healthy,healthy
+data\Tomato___healthy\f04f1e27-b6b0-43a6-b5c5-a4ec6d75ed3e___RS_HL 9737.JPG,healthy,healthy
+data\Tomato___healthy\d01d616c-7259-461f-9f3e-98fa7a3f86e1___RS_HL 9922.JPG,healthy,healthy
+data\Tomato___healthy\85305af1-0d24-4eba-a750-f74c0e6657f4___RS_HL 9635.JPG,healthy,healthy
+data\Tomato___healthy\efe02473-2f94-4ff5-a478-cc9d8ebd79da___RS_HL 9671.JPG,healthy,healthy
+data\Tomato___healthy\3dd714a8-5c95-4d47-a9d0-0ac15a499c2c___RS_HL 0386.JPG,healthy,healthy
+data\Tomato___healthy\74579097-2dd7-4d15-8f73-f09e7d919b51___RS_HL 9773.JPG,healthy,healthy
+data\Tomato___healthy\89aa561a-1ea7-4e24-a92b-47f3dedcecdb___RS_HL 0107.JPG,healthy,healthy
+data\Tomato___healthy\dbbde73f-e630-4799-9a08-37bd5602f1b2___GH_HL Leaf 208.JPG,healthy,healthy
+data\Tomato___healthy\9266e5f5-ab7a-461a-836d-fa03f1669a6a___RS_HL 9810.JPG,healthy,healthy
+data\Tomato___healthy\67549f03-2c86-44b7-9730-32d4a23287f3___GH_HL Leaf 495.2.JPG,healthy,healthy
+data\Tomato___healthy\0326b4b6-0f25-47af-bfd9-d8fec314a4f5___RS_HL 0621.JPG,healthy,healthy
+data\Tomato___healthy\0f0fc0ee-b19b-4f90-ab41-8f693131f57d___RS_HL 9890.JPG,healthy,healthy
+data\Tomato___healthy\1a939012-5b9b-4dfa-aeda-ba97ec857903___GH_HL Leaf 278.JPG,healthy,healthy
+data\Tomato___healthy\4127b1a7-3442-4847-96cb-7ea68495039e___GH_HL Leaf 259.JPG,healthy,healthy
+data\Tomato___healthy\714b5b2d-482e-4276-8a06-ecf6a18bdb52___RS_HL 9941.JPG,healthy,healthy
+data\Tomato___healthy\dd7d8e47-35f8-4c97-900b-f095694c38ed___GH_HL Leaf 313.JPG,healthy,healthy
+data\Tomato___healthy\7b953f3c-719f-4b0e-b62d-2c651eac6c18___RS_HL 0635.JPG,healthy,healthy
+data\Tomato___healthy\c1471859-34d7-495c-b280-82ea8346e99b___RS_HL 0285.JPG,healthy,healthy
+data\Tomato___healthy\46ff56ce-bf5d-48b9-89d8-d096a288f62b___RS_HL 9630.JPG,healthy,healthy
+data\Tomato___healthy\bef34d1a-3d57-4b46-a4ac-70702a4ca5db___RS_HL 9799.JPG,healthy,healthy
+data\Tomato___healthy\bb0d7ad0-8374-41a1-85bd-699892bb8431___RS_HL 0176.JPG,healthy,healthy
+data\Tomato___healthy\d38fc068-8503-4868-9c57-8fba55a7892d___RS_HL 0293.JPG,healthy,healthy
+data\Tomato___healthy\da1015eb-5c8e-436d-b367-d1f98a034e44___RS_HL 0382.JPG,healthy,healthy
+data\Tomato___healthy\9c42acb9-3794-41d5-acc0-3c4949aa5e52___RS_HL 0442.JPG,healthy,healthy
+data\Tomato___healthy\017a4026-813a-4983-887a-4052bb78c397___RS_HL 0218.JPG,healthy,healthy
+data\Tomato___healthy\ca15ccb7-1f30-4dd6-aa46-8494a41c3a9d___RS_HL 9757.JPG,healthy,healthy
+data\Tomato___healthy\8312b46c-abee-4c16-9790-d577e026d571___RS_HL 9860.JPG,healthy,healthy
+data\Tomato___healthy\50a1376a-3a56-40b5-9f95-614689509505___GH_HL Leaf 413.JPG,healthy,healthy
+data\Tomato___healthy\efe384e9-8131-4164-884f-dff1d0995608___RS_HL 0272.JPG,healthy,healthy
+data\Tomato___healthy\22356f83-9bb2-4b42-9283-bbf8e0dffba0___RS_HL 0430.JPG,healthy,healthy
+data\Tomato___healthy\4255f30c-f233-4706-9334-bc3c0d09d63d___GH_HL Leaf 372.2.JPG,healthy,healthy
+data\Tomato___healthy\879b48e5-11f8-4989-8226-08af79bd6eb1___RS_HL 0453.JPG,healthy,healthy
+data\Tomato___healthy\11fe6fbc-a1a9-4cc4-ba85-a6864a4e9bae___GH_HL Leaf 280.JPG,healthy,healthy
+data\Tomato___healthy\ec59e000-1ee0-4998-a68f-abbfa6f6d009___RS_HL 0226.JPG,healthy,healthy
+data\Tomato___healthy\dfa6e9aa-b240-4148-bdef-5c0f21ff62ff___RS_HL 0318.JPG,healthy,healthy
+data\Tomato___healthy\724de01c-90cd-48e7-9360-749bb5b4713b___GH_HL Leaf 271.1.JPG,healthy,healthy
+data\Tomato___healthy\8cc11f24-0b79-4eda-8a09-9c776e0a9c1e___RS_HL 9728.JPG,healthy,healthy
+data\Tomato___healthy\c910ce6d-8dd7-4c9f-9530-dd26684058d3___RS_HL 9697.JPG,healthy,healthy
+data\Tomato___healthy\d4091850-464c-4655-9edc-395f43c365e9___RS_HL 9657.JPG,healthy,healthy
+data\Tomato_Yellow\IMG-20240728-WA0055_aug_562.jpg,yellowed,yellowed
+data\Tomato_Yellow\leaf_mold_nightshade1x500_aug_1101.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_160214_aug_1001.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0054_aug_554.jpg,yellowed,yellowed
+data\Tomato_Yellow\EB_(992)_aug_27.jpg,yellowed,yellowed
+data\Tomato_Yellow\Leaf Miner Flies_155.jpg,yellowed,yellowed
+data\Tomato_Yellow\Gls42_hight_aug_428.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0096_aug_739.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_487.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_602.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0040_aug_597.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155144_aug_760.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155144_aug_759.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_548.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_154710_aug_1019.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_456.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_160217_aug_998.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_465.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155435_aug_989.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_154920_aug_996.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240725-WA0025_aug_309.jpg,yellowed,yellowed
+data\Tomato_Yellow\EB_(992)_aug_29.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0125_aug_365.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_306.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240725-WA0031_aug_345.jpg,yellowed,yellowed
+data\Tomato_Yellow\Leaf Miner Flies_158.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0048_aug_427.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0167_aug_674.jpg,yellowed,yellowed
+data\Tomato_Yellow\tomato-early-blight-1_jpg.rf.2d410d4d98333cbe3684696fd1ccd375_aug_267.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_86.jpg,yellowed,yellowed
+data\Tomato_Yellow\leaf_mold_tomato4x1200_jpg.rf.7eb8542a15d6cee5ab7fbba1e82bc156_aug_904.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_108.jpg,yellowed,yellowed
+data\Tomato_Yellow\Tomato-diseases-prevention-treatment--Early-blight-_jpg.rf.218d855be5666cc2019881969d402d66_aug_204.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0058_aug_489.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_422.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240725-WA0031_aug_344.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0050_aug_533.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0024_aug_605.jpg,yellowed,yellowed
+data\Tomato_Yellow\tomato-early-blight-1_jpg.rf.c264a79550f51fdf322e250d66bbd554_aug_60.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0058_aug_491.jpg,yellowed,yellowed
+data\Tomato_Yellow\leafmoldtomato1_jpg.rf.df3ad74ae74fa1cf1ca0e066ad924622_aug_915.jpg,yellowed,yellowed
+data\Tomato_Yellow\Tomato-diseases-prevention-treatment--Early-blight-_jpg.rf.218d855be5666cc2019881969d402d66_aug_205.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_160035_aug_1068.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_417.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_109.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_236.jpg,yellowed,yellowed
+data\Tomato_Yellow\Early-blight-of-tomato-980x380_aug_666.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_468.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0059_aug_781.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_368.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_229.jpg,yellowed,yellowed
+data\Tomato_Yellow\Gls42_change_270_aug_343.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_169.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155511_aug_979.jpg,yellowed,yellowed
+data\Tomato_Yellow\Leaf Miner Flies_166.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_82.jpg,yellowed,yellowed
+data\Tomato_Yellow\tomato-early-blight-1_jpg.rf.8b480156e5d50b37f7de7031d6663c32_aug_217.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_233.jpg,yellowed,yellowed
+data\Tomato_Yellow\Leaf Miner Flies_19.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_219.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_188.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0124_aug_400.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240725-WA0038_aug_304.jpg,yellowed,yellowed
+data\Tomato_Yellow\leaf_mold_tomato7x1200_jpg.rf.406ff427b5d2cc532d3a89d6cb1b3d6f_aug_1160.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_384.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240724-WA0022_aug_161.jpg,yellowed,yellowed
+data\Tomato_Yellow\leafmoldtomato1_jpg.rf.8fd3cb804b497243063ae379717801b8_aug_918.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_716.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0087_aug_709.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0078_aug_727.jpg,yellowed,yellowed
+data\Tomato_Yellow\100_4542_aug_12.jpg,yellowed,yellowed
+data\Tomato_Yellow\1576389-early_20blight_20symptoms_aug_723.jpg,yellowed,yellowed
+data\Tomato_Yellow\4118c92ffde66d327ee14e4023320bf7_aug_72.jpg,yellowed,yellowed
+data\Tomato_Yellow\dscn6690_aug_39.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_154646_aug_964.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_366.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0112_aug_382.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_75.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0059_aug_780.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0199_aug_660.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155134_aug_1137.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_222.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_160035_aug_1062.jpg,yellowed,yellowed
+data\Tomato_Yellow\DSC_3019_320x209_aug_502.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_285.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0073_aug_492.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155435_aug_988.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155138_aug_1131.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_313.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0107_aug_682.jpg,yellowed,yellowed
+data\Tomato_Yellow\HighTunnel_TLM6_aug_185.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0060_aug_520.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0154_aug_411.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_154702_aug_794.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_632.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0026_aug_642.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0038_aug_480.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_278.jpg,yellowed,yellowed
+data\Tomato_Yellow\Leaf Miner Flies_131.jpg,yellowed,yellowed
+data\Tomato_Yellow\EB_(992)_aug_30.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_203.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155134_aug_1139.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_352.jpg,yellowed,yellowed
+data\Tomato_Yellow\dscn3168_aug_663.jpg,yellowed,yellowed
+data\Tomato_Yellow\Leaf Miner Flies_417.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0169_aug_670.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0167_aug_675.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_401.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0089_aug_714.jpg,yellowed,yellowed
+data\Tomato_Yellow\p1020083cs_aug_306.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155449_aug_1169.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_4.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_258.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_201.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_154908_aug_1000.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_618.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0036_aug_595.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240812-WA0203_aug_842.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_163.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_353.jpg,yellowed,yellowed
+data\Tomato_Yellow\Early Blight_364.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_76.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0046_aug_581.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_67.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_360.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0089_aug_713.jpg,yellowed,yellowed
+data\Tomato_Yellow\web1_copy_early-blight-6-_0_aug_81.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240812-WA0203_aug_841.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155144_aug_758.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155437_aug_1191.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_192.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_190.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240729-WA0076_aug_884.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240724-WA0055_aug_188.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0038_aug_482.jpg,yellowed,yellowed
+data\Tomato_Yellow\Gls42_change_90_aug_566.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0115_aug_391.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_421.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240724-WA0022_aug_163.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_161243_aug_1191.jpg,yellowed,yellowed
+data\Tomato_Yellow\halleck_tomato_earlyblight__inline-half_aug_540.jpg,yellowed,yellowed
+data\Tomato_Yellow\halleck_tomato_earlyblight__inline-half_aug_541.jpg,yellowed,yellowed
+data\Tomato_Yellow\halleck_tomato_earlyblight__inline-half_aug_542.jpg,yellowed,yellowed
+data\Tomato_Yellow\halleck_tomato_earlyblight__inline-half_aug_543.jpg,yellowed,yellowed
+data\Tomato_Yellow\halleck_tomato_earlyblight__inline-half_aug_545.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0108_aug_684.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_436.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0040_aug_428.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240812-WA0245_aug_815.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0047_aug_576.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_279.jpg,yellowed,yellowed
+data\Tomato_Yellow\Gls4_hight_aug_296.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_513.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240724-WA0068_aug_260.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0061_aug_498.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_291.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240724-WA0106_aug_269.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_160551_aug_1130.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0072_aug_793.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_488.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_399.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_154702_aug_795.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_601.jpg,yellowed,yellowed
+data\Tomato_Yellow\leaf_mold_nightshade1x500_aug_1102.jpg,yellowed,yellowed
+data\Tomato_Yellow\607-155-0_aug_80.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_143.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_72.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_392.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0050_aug_534.jpg,yellowed,yellowed
+data\Tomato_Yellow\dscn3168_aug_659.jpg,yellowed,yellowed
+data\Tomato_Yellow\DSC_3019_320x209_aug_501.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_206.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_180.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_78.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_528.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_160039_aug_1048.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_7.jpg,yellowed,yellowed
+data\Tomato_Yellow\Leaf Miner Flies_494.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240724-WA0073_aug_247.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_611.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_248.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0108_aug_360.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155144_aug_762.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240727-WA0114_aug_417.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0086_aug_749.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0053_aug_602.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240725-WA0025_aug_311.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_23.jpg,yellowed,yellowed
+data\Tomato_Yellow\leaf_mold_tomato4x1200_aug_1090.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_160551_aug_1131.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_155153_aug_874.jpg,yellowed,yellowed
+data\Tomato_Yellow\tomato-early-blight-1_jpg.rf.8b480156e5d50b37f7de7031d6663c32_aug_222.jpg,yellowed,yellowed
+data\Tomato_Yellow\Early Blight_92.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_259.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0073_aug_495.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_485.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240724-WA0025_aug_171.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_540.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_542.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_462.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_74.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_467.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_161020_aug_1105.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0083_aug_767.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_152.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG_20251102_160221_aug_1162.jpg,yellowed,yellowed
+data\Tomato_Yellow\IMG-20240728-WA0065_aug_500.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_536.jpg,yellowed,yellowed
+data\Tomato_Yellow\Magnesium Deficiency_516.jpg,yellowed,yellowed
+data\Tomato__Spotted\image (978).JPG,spotted,spotted
+data\Tomato__Spotted\8e31852e-12b6-413d-9f09-c4d7608326b5___JR_Sept.L.S 2487.JPG,spotted,spotted
+data\Tomato__Spotted\52.JPG,spotted,spotted
+data\Tomato__Spotted\36d0b778-94d1-4475-a513-d0611131a996___Keller.St_CG 1892.JPG,spotted,spotted
+data\Tomato__Spotted\53f8a06e-20f1-4433-b558-01f7e5d14dba___Matt.S_CG 0730.JPG,spotted,spotted
+data\Tomato__Spotted\5e53b114-be67-4f52-9727-904f7521451a___Matt.S_CG 0694.JPG,spotted,spotted
+data\Tomato__Spotted\image (1314).JPG,spotted,spotted
+data\Tomato__Spotted\76eda6fd-558c-4fcf-951b-c70bef5b8bc5___Matt.S_CG 0880.JPG,spotted,spotted
+data\Tomato__Spotted\image (1050).JPG,spotted,spotted
+data\Tomato__Spotted\image (2056).JPG,spotted,spotted
+data\Tomato__Spotted\image (562).JPG,spotted,spotted
+data\Tomato__Spotted\2741b105-dacf-4ed8-bedf-4fc395f8947c___Keller.St_CG 1943.JPG,spotted,spotted
+data\Tomato__Spotted\0806cabf-f026-43bd-a508-0e8e5a185341___Matt.S_CG 1266.JPG,spotted,spotted
+data\Tomato__Spotted\image (214).JPG,spotted,spotted
+data\Tomato__Spotted\image (275).JPG,spotted,spotted
+data\Tomato__Spotted\image (95).JPG,spotted,spotted
+data\Tomato__Spotted\a8757243-07bd-490a-b1fc-f6a766e88edd___Matt.S_CG 6766.JPG,spotted,spotted
+data\Tomato__Spotted\image (328).JPG,spotted,healthy
+data\Tomato__Spotted\image (322).JPG,spotted,spotted
+data\Tomato__Spotted\c280146e-f898-446c-a1e2-af20cc2b0251___Keller.St_CG 1884.JPG,spotted,spotted
+data\Tomato__Spotted\37.JPG,spotted,spotted
+data\Tomato__Spotted\76209651-9e68-4431-8ec8-b7483d548089___Matt.S_CG 6761.JPG,spotted,spotted
+data\Tomato__Spotted\image (318).JPG,spotted,spotted
+data\Tomato__Spotted\de618e1c-a280-4294-a531-f0c94dc33c99___Keller.St_CG 2024.JPG,spotted,spotted
+data\Tomato__Spotted\b27bfe7e-22a0-478f-9d81-b1b81ea0f732___Matt.S_CG 7433.JPG,spotted,spotted
+data\Tomato__Spotted\image (961).JPG,spotted,spotted
+data\Tomato__Spotted\image (200).JPG,spotted,spotted
+data\Tomato__Spotted\image (953).JPG,spotted,spotted
+data\Tomato__Spotted\5d1cc870-27d2-4442-bc2a-a8788543d326___JR_Sept.L.S 2578.JPG,spotted,spotted
+data\Tomato__Spotted\image (823).JPG,spotted,spotted
+data\Tomato__Spotted\image (1521).JPG,spotted,spotted
+data\Tomato__Spotted\image (294).JPG,spotted,spotted
+data\Tomato__Spotted\2f4afdee-f957-400f-8515-4ea92173d00d___Matt.S_CG 0667.JPG,spotted,spotted
+data\Tomato__Spotted\2c51b21d-6890-491a-9fd0-08fd5628f26f___Matt.S_CG 7598.JPG,spotted,spotted
+data\Tomato__Spotted\8ea5ab78-1e1f-4f6b-97b0-84550af26040___Keller.St_CG 2039.JPG,spotted,spotted
+data\Tomato__Spotted\554209e0-920f-49d5-b18b-ca120637ef79___Matt.S_CG 6770.JPG,spotted,spotted
+data\Tomato__Spotted\image (1131).JPG,spotted,spotted
+data\Tomato__Spotted\adb55578-5e78-4544-8415-baa2960871c4___Keller.St_CG 2026.JPG,spotted,spotted
+data\Tomato__Spotted\image (28).JPG,spotted,spotted
+data\Tomato__Spotted\e72c5427-8973-4ba3-9654-ac7197296aa4___Matt.S_CG 0854.JPG,spotted,spotted
+data\Tomato__Spotted\61edf176-f7f8-4f52-a73d-5b40711b93b6___Matt.S_CG 0873.JPG,spotted,spotted
+data\Tomato__Spotted\image (1726).JPG,spotted,spotted
+data\Tomato__Spotted\image (1500).JPG,spotted,spotted
+data\Tomato__Spotted\681a274a-abbf-4498-bb37-02192cc336a9___Matt.S_CG 6333.JPG,spotted,spotted
+data\Tomato__Spotted\image (1843).JPG,spotted,spotted
+data\Tomato__Spotted\48.JPG,spotted,spotted
+data\Tomato__Spotted\image (996).JPG,spotted,spotted
+data\Tomato__Spotted\dc98cddf-6178-4199-8e81-d5e3987f67b6___Matt.S_CG 6335.JPG,spotted,spotted
+data\Tomato__Spotted\1dd56ebe-f509-4ec1-a43e-13bd49b263e5___GCREC_Bact.Sp 3832.JPG,spotted,spotted
+data\Tomato__Spotted\image (44).JPG,spotted,spotted
+data\Tomato__Spotted\image (109).JPG,spotted,spotted
+data\Tomato__Spotted\image (987).JPG,spotted,spotted
+data\Tomato__Spotted\444b3794-ac77-4dab-a3d0-556086c7ec89___Matt.S_CG 1080.JPG,spotted,spotted
+data\Tomato__Spotted\d2b21778-763d-4333-be05-50e71a8738cd___Matt.S_CG 1083.JPG,spotted,spotted
+data\Tomato__Spotted\53f65bdf-e5cc-4e3a-a672-43ac0edc8f24___Matt.S_CG 6098.JPG,spotted,spotted
+data\Tomato__Spotted\36cf7d2c-a820-4311-9d16-443e04e13a15___Matt.S_CG 0700.JPG,spotted,spotted
+data\Tomato__Spotted\7766c624-4ac3-4983-a668-5a0cc63b41b2___Matt.S_CG 0670.JPG,spotted,spotted
+data\Tomato__Spotted\image (1744).JPG,spotted,spotted
+data\Tomato__Spotted\eeb47d84-df6f-4178-ab6f-09cfd26dae64___Keller.St_CG 1885.JPG,spotted,spotted
+data\Tomato__Spotted\7c996d55-df58-488b-afa6-085c8c5458fc___Matt.S_CG 2717.JPG,spotted,spotted
+data\Tomato__Spotted\517f61e6-4754-4c31-939b-cfa16d655b71___Matt.S_CG 6320.JPG,spotted,spotted
+data\Tomato__Spotted\image (876).JPG,spotted,spotted
+data\Tomato__Spotted\1c7bc7c5-daec-45bd-beb9-89beb159c755___Keller.St_CG 2018.JPG,spotted,spotted
+data\Tomato__Spotted\image (1519).JPG,spotted,spotted
+data\Tomato__Spotted\181ba21a-dd6f-4f26-b279-6734d3579449___Matt.S_CG 7593.JPG,spotted,spotted
+data\Tomato__Spotted\db085918-0f2d-425a-8b10-ed5b7e6e4eb4___JR_Sept.L.S 2531.JPG,spotted,spotted
+data\Tomato__Spotted\d5aea5fd-511a-4b5a-92d5-b4063c2c9615___Matt.S_CG 0669.JPG,spotted,spotted
+data\Tomato__Spotted\cb6929ff-8e9b-42f2-97d4-ec388a5a6b06___JR_Sept.L.S 8461.JPG,spotted,spotted
+data\Tomato__Spotted\a9f7e7d6-cb65-4fcf-961d-7a7900bbed6d___Matt.S_CG 7758.JPG,spotted,spotted
+data\Tomato__Spotted\image (1220).JPG,spotted,spotted
+data\Tomato__Spotted\image (1913).JPG,spotted,spotted
+data\Tomato__Spotted\51.JPG,spotted,spotted
+data\Tomato__Spotted\image (983).JPG,spotted,spotted
+data\Tomato__Spotted\34.JPG,spotted,spotted
+data\Tomato__Spotted\53.JPG,spotted,spotted
+data\Tomato__Spotted\14c04ba8-7151-4797-8e35-e3732dcab1ca___Matt.S_CG 7529.JPG,spotted,spotted
+data\Tomato__Spotted\34bba791-1db5-40f8-b067-46518c17b75a___Matt.S_CG 2534.JPG,spotted,spotted
+data\Tomato__Spotted\6fe85fcb-85fd-46cb-b3f3-6039dc935e79___Matt.S_CG 7532.JPG,spotted,spotted
+data\Tomato__Spotted\47b7c127-2842-42ef-8deb-fffeb63eff5b___Matt.S_CG 6159.JPG,spotted,spotted
+data\Tomato__Spotted\59a17e56-9717-4eaa-857d-e7511f00b633___Matt.S_CG 1027.JPG,spotted,spotted
+data\Tomato__Spotted\18b450ff-ae57-4873-9c73-7ebef0b659cd___Matt.S_CG 0953.JPG,spotted,spotted
+data\Tomato__Spotted\6dd10d1f-99af-4292-be90-aa038682da34___Matt.S_CG 1006.JPG,spotted,spotted
+data\Tomato__Spotted\dd38bc88-4874-477e-bb21-1435aed61de8___Matt.S_CG 0759.JPG,spotted,spotted
+data\Tomato__Spotted\image (1780).JPG,spotted,spotted
+data\Tomato__Spotted\0a95b5b7-7bfb-4201-9320-dae33498081a___JR_Sept.L.S 2482.JPG,spotted,spotted
+data\Tomato__Spotted\17e3282e-f327-4245-95b1-a4fee7b33838___Matt.S_CG 2619.JPG,spotted,spotted
+data\Tomato__Spotted\de026b6e-618a-4d24-8e9a-511144aa94d9___Matt.S_CG 0915.JPG,spotted,spotted
+data\Tomato__Spotted\d47bf62b-98b7-434a-881f-0ad1db20315c___Matt.S_CG 6753.JPG,spotted,spotted
+data\Tomato__Spotted\7c00659c-19a4-404b-a244-b4798daa6c76___Matt.S_CG 0795.JPG,spotted,spotted
+data\Tomato__Spotted\b7e27afc-2044-4b28-8930-805708d7dce8___Matt.S_CG 0662.JPG,spotted,spotted
+data\Tomato__Spotted\a84771c5-c157-409f-98b4-49dd815083f0___Matt.S_CG 6456.JPG,spotted,spotted
+data\Tomato__Spotted\image (582).JPG,spotted,spotted
+data\Tomato__Spotted\8d8730db-4a12-4324-8218-47a86ea6b44e___Matt.S_CG 7708.JPG,spotted,spotted
+data\Tomato__Spotted\330bf5ca-8474-4958-a889-3c54bb96ec6a___Matt.S_CG 6557.JPG,spotted,spotted
+data\Tomato__Spotted\2e8ffaaa-1ddd-436d-8672-b3274acf0067___Matt.S_CG 7806.JPG,spotted,spotted
+data\Tomato__Spotted\41.JPG,spotted,spotted
+data\Tomato__Spotted\image (1046).JPG,spotted,spotted
+data\Tomato__Spotted\image (651).JPG,spotted,spotted
+data\Tomato__Spotted\c9cc01b8-20f0-4556-9c62-21d2eead2ed1___JR_Sept.L.S 8423.JPG,spotted,spotted
+data\Tomato__Spotted\3764603c-7343-4eb1-9698-5b709f5a6369___JR_Sept.L.S 2561.JPG,spotted,spotted
+data\Tomato__Spotted\5c2f5353-dfee-4a06-83a9-55b219eca458___Matt.S_CG 1262.JPG,spotted,spotted
+data\Tomato__Spotted\image (1350).JPG,spotted,spotted
+data\Tomato__Spotted\d5a1e4e1-f646-408e-b0af-e64262e492d8___Matt.S_CG 0884.JPG,spotted,spotted
+data\Tomato__Spotted\48bad913-fbef-4845-bc2d-dbc06f0c2bcc___Matt.S_CG 7790.JPG,spotted,spotted
+data\Tomato__Spotted\cb1f11d6-497a-4b36-a6c0-0ef5e7362e05___Matt.S_CG 6481.JPG,spotted,spotted
+data\Tomato__Spotted\bb541e5c-bb48-4f8b-8557-98d8a60a41d6___JR_Sept.L.S 2550.JPG,spotted,spotted
+data\Tomato__Spotted\f43ce703-8d4d-4e97-8e23-788f56338c09___Matt.S_CG 6660.JPG,spotted,spotted
+data\Tomato__Spotted\image (693).JPG,spotted,spotted
+data\Tomato__Spotted\062f056c-5c23-4712-bbe2-f53bae4d7ad5___Matt.S_CG 7534.JPG,spotted,spotted
+data\Tomato__Spotted\image (1026).JPG,spotted,spotted
+data\Tomato__Spotted\22.JPG,spotted,spotted
+data\Tomato__Spotted\image (676).JPG,spotted,spotted
+data\Tomato__Spotted\6d01e191-a269-45c0-9212-53a678c037b3___Keller.St_CG 1932.JPG,spotted,spotted
+data\Tomato__Spotted\069e7256-c9ac-4544-a89c-54a1ebf4ed23___Matt.S_CG 2434.JPG,spotted,spotted
+data\Tomato__Spotted\6eefe3d9-fe0a-4e1c-a297-4009e7d37d56___Matt.S_CG 6490.JPG,spotted,spotted
+data\Tomato__Spotted\508b4f17-3dca-4062-abdf-e879df2eda55___JR_Sept.L.S 8505.JPG,spotted,spotted
+data\Tomato__Spotted\image (491).JPG,spotted,spotted
+data\Tomato__Spotted\54f54619-e1a8-4e99-ac00-798a65bea648___JR_Sept.L.S 8462.JPG,spotted,spotted
+data\Tomato__Spotted\image (1664).JPG,spotted,spotted
+data\Tomato__Spotted\image (1763).JPG,spotted,spotted
+data\Tomato__Spotted\12.JPG,spotted,spotted
+data\Tomato__Spotted\image (822).JPG,spotted,spotted
+data\Tomato__Spotted\image (859).JPG,spotted,spotted
+data\Tomato__Spotted\38d4dce3-2aea-4488-a5ef-1d95c25b6e69___Matt.S_CG 1384.JPG,spotted,spotted
+data\Tomato__Spotted\image (289).JPG,spotted,spotted
+data\Tomato__Spotted\f25949bd-2509-489a-922d-e3cba060b02d___Matt.S_CG 6438.JPG,spotted,spotted
+data\Tomato__Spotted\59bf9a0a-7c6f-44d7-ae59-b987b59b7af4___Matt.S_CG 6180.JPG,spotted,spotted
+data\Tomato__Spotted\9b24d726-394f-4db4-b87d-a87a4def7b85___JR_Sept.L.S 2594.JPG,spotted,spotted

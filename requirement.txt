@@ -1,0 +1,6 @@
+torch
+torchvision
+gradio
+pillow
+scikit-learn
+matplotlib
